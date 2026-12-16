@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.smoke_results/
+.report_*.png
+*.tmp
+~$*.docx
+results/
+report/
+make_report.py
